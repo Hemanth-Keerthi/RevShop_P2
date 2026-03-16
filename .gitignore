@@ -1,0 +1,22 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Build folders
+target/
+out/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploads folder (if it contains runtime files)
+uploads/
+
+# Environment / config
+.env
